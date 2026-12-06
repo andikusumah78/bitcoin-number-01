@@ -7,8 +7,13 @@ deterministic: the same bytes on every run.
 
 import os
 
+# The call's two facts, kept as constants so the number and the moment it
+# names stay in sync everywhere they appear.
+PRICE = "$44,100"
+MOMENT = "00:00 UTC on 8 December 2026"
+
 LINE = (
-    "Bitcoin trades at $44,100 at 00:00 UTC on 8 December 2026: the $3.6B "
+    f"Bitcoin trades at {PRICE} at {MOMENT}: the $3.6B "
     "long liquidation flush bottomed at $41,679, buyers are defending the "
     "$42,000-$43,000 shelf, and short-covering plus positioning ahead of "
     "the 9 December Fed decision lifts price back toward $44,000."
